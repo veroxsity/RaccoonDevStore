@@ -2,8 +2,8 @@
   "name": "Bandit Launcher (Native Mouse)",
   "package": "Microsoft.MicrosoftEdge.BanditLauncher",
   "summary": "Bandit Launcher with native mouse support, as its own package.",
-  "version": "1.0.0.108",
-  "updated": "2026-10-23",
+  "version": "1.0.0.149",
+  "updated": "2026-12-06",
   "developer": "BanditVault",
   "category": "Game launcher",
   "compatibility": ["Xbox Series S", "Xbox Series X"],
@@ -14,7 +14,7 @@
       "label": "Download APPX",
       "url": "https://github.com/veroxsity/JavaUWP/releases/download/nightly-native/BanditLauncherNative-nightly.appx",
       "architecture": "x64",
-      "size": "417 MB"
+      "size": "420 MB"
     },
     {
       "label": "Certificate",

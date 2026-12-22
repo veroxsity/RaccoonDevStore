@@ -1,0 +1,32 @@
+{
+  "name": "StardewValleyUWP",
+  "package": "BanditVault.StardewValleyUWP",
+  "summary": "Stardew Valley with SMAPI mods on Xbox Developer Mode.",
+  "version": "0.1.21.4",
+  "updated": "2026-11-18",
+  "developer": "BanditVault",
+  "category": "Game port",
+  "compatibility": ["Xbox Series S"],
+  "cover": "cover.png",
+  "about": "about.md",
+  "downloads": [
+    {
+      "label": "Download MSIX",
+      "url": "https://github.com/veroxsity/StardewValleyUWP/releases/download/nightly/StardewValleyUWP_0.1.21.4_x64.msix",
+      "architecture": "x64",
+      "size": "6.8 MB"
+    },
+    {
+      "label": "Download VCLibs dependency",
+      "url": "https://github.com/veroxsity/StardewValleyUWP/releases/download/nightly/Microsoft.VCLibs.x64.14.00.appx",
+      "architecture": "x64",
+      "size": "876 KB"
+    },
+    {
+      "label": "SHA-256 checksums",
+      "url": "https://github.com/veroxsity/StardewValleyUWP/releases/download/nightly/SHA256SUMS.txt",
+      "size": "201 B"
+    }
+  ],
+  "source": "https://github.com/veroxsity/StardewValleyUWP"
+}

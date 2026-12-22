@@ -9,6 +9,7 @@ Downloads are hosted here or point at the project's own release. Listings link t
 ## Apps
 
 - Bandit Launcher, Minecraft Java Edition on Xbox Series S and Series X
+- StardewValleyUWP, Stardew Valley with SMAPI mods on Xbox Series S
 
 ## Installing
 
